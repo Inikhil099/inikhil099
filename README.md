@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nikhil</h1>
-<h3 align="center">Aspiring Full Stack Developer with a strong foundation in HTML, CSS, JavaScript, and modern web technologies. I am a motivated and quick learner, I bring with me a strong academic foundation, problem-solving ability, and a genuine enthusiasm for gaining practical experience in a professional environment.</h3>
+<h3 align="center">Full Stack Developer</h3>
 
 - 🌱 I’m currently learning **AWS and GCP**
 
